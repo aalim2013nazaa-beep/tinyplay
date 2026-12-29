@@ -27,7 +27,7 @@ Press `q` to stop a song, or type `!quit` to leave.
 - There's a short wait while the song downloads. The temporary file is deleted afterwards.
 - If something is "not recognized", reopen PowerShell and run the install steps again.
 Type	What it does
-!play song - artist	plays now
+##!play song - artist	plays now
 !add song - artist	adds to queue
 !skip, !pause, !resume, !stop	controls playback (!stop also clears the queue)
 !remove 2	removes item 2 from the queue
