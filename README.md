@@ -1,6 +1,6 @@
 # tinyplay
 A PowerShell music player with cava-style bars, for Windows.
-Type a song name and it plays it from SoundCloud. No login needed.
+Queue songs, save playlists and replay recent ones. Plays from SoundCloud with no login needed.
 
 ## Install (once)
 Open PowerShell and run:
@@ -16,23 +16,32 @@ Open PowerShell and run:
 
     powershell -ExecutionPolicy Bypass -File $HOME\tinyplay\tinyplay.ps1
 
-Then type:
+Then type a command and press Enter.
 
-    !play song - artist
+## Commands
 
-Press `q` to stop a song, or type `!quit` to leave.
+| Type | What it does |
+|---|---|
+| `!play song - artist` | Plays a song now |
+| `!add song - artist` | Adds a song to the queue |
+| `!skip` | Skips to the next song |
+| `!pause` | Pauses the song |
+| `!resume` | Resumes the song |
+| `!stop` | Stops and clears the queue |
+| `!remove 2` | Removes song 2 from the queue |
+| `!again 1` | Replays song 1 from recently played |
+| `!save chill` | Saves the current song and queue as a playlist called chill |
+| `!load chill` | Adds the chill playlist to the queue |
+| `!lists` | Shows your playlists |
+| `!delete chill` | Deletes the chill playlist |
+| `!source sc` | Uses SoundCloud (default) |
+| `!source yt` | Uses YouTube (needs Firefox signed in to YouTube) |
+| `!help` | Shows the list of commands |
+| `!quit` | Closes the player |
 
 ## Good to know
-- Some songs aren't on SoundCloud, and you may get a remix or cover. Check the title above the bars.
-- There's a short wait while the song downloads. The temporary file is deleted afterwards.
+- Some songs aren't on SoundCloud, and you may get a remix or cover. Check the title on screen.
+- The screen may freeze for a few seconds while a song downloads.
+- Make the window fairly tall so the screen doesn't scroll.
+- Playlists and history are saved in `tinyplay-data.json` in your user folder.
 - If something is "not recognized", reopen PowerShell and run the install steps again.
-Type	What it does
-##!play song - artist	plays now
-!add song - artist	adds to queue
-!skip, !pause, !resume, !stop	controls playback (!stop also clears the queue)
-!remove 2	removes item 2 from the queue
-!again 1	replays from recently played
-!save chill	saves the current song and queue as a playlist
-!load chill, !lists, !delete chill	manages playlists
-!source yt or !source sc	YouTube (your Firefox login) or SoundCloud
-!quit	exits
